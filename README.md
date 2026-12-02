@@ -10,7 +10,7 @@ I enjoy working with data, building predictive models, exploring time-series pat
 - 🧠 Interested in Machine Learning, Deep Learning and Time Series Analysis.
 - 📊 Experienced in data preprocessing, exploratory data analysis and predictive modelling.
 - 💻 Building practical projects using Python, SQL and data science technologies.
-- 📍 Moradabad, Uttar Pradesh, India.
+
 
 ---
 
