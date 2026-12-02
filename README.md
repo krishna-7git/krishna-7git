@@ -97,22 +97,6 @@ A time-series analysis project focused on studying financial market trends, temp
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=krishna-7git&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=krishna-7git&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=krishna-7git&theme=tokyonight&hide_border=true)
-
----
-
-## 📈 Contribution Activity
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=krishna-7git&theme=tokyo-night&hide_border=true)
-
----
-
 ## 🎓 Education
 
 **Bennett University**
@@ -131,18 +115,6 @@ B.Tech – Computer Science Engineering (Data Science Specialization)
 - Data Mining
 - Time Series Analysis
 
----
-
-## 📜 Certifications
-
-- Machine Learning and AI
-- Text Mining and Analytics – Coursera
-- Agile Project Management – Coursera
-- Data Structures and Algorithms – Coursera
-- SQL for Data Science
-- Time Series Forecasting
-
----
 
 ## 📫 Connect With Me
 
