@@ -120,8 +120,6 @@ B.Tech – Computer Science Engineering (Data Science Specialization)
 
 📧 **Email:** [krishna.malhotra972004@gmail.com](mailto:krishna.malhotra972004@gmail.com)
 
-📍 **Location:** Moradabad, Uttar Pradesh, India
-
 ---
 
 ⭐ Thanks for visiting my GitHub profile! Feel free to explore my repositories and projects.
